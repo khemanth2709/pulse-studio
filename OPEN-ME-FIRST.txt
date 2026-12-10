@@ -1,0 +1,34 @@
+PULSE STUDIO 1.2.1 - START HERE
+=========================
+
+IMPORTANT: DO NOT double-click index.html.
+
+This project uses native JavaScript ES modules. Modern browsers block local module imports from file:// URLs. Opening index.html directly can therefore show an empty page. The updated build displays a startup explanation in that case, but the application must still be served over localhost or HTTPS.
+
+WINDOWS
+1. Extract the complete ZIP.
+2. Open this extracted project folder (the folder containing START-WINDOWS.bat).
+3. Double-click START-WINDOWS.bat.
+4. Keep the Pulse Studio Server terminal window open.
+5. Use the localhost URL opened by the launcher (normally http://127.0.0.1:8765/).
+6. On the Welcome screen, click LOAD INCLUDED DEMO MIX for an instant two-deck demo, or load your own audio into Deck A and Deck B.
+
+If Windows says Python is missing, install Python 3 from python.org and enable the PATH option, then run START-WINDOWS.bat again.
+
+If the launcher chooses a different port, use the exact URL printed in the terminal. Do not open a file:// URL.
+
+For startup diagnostics, open diagnostics.html from the same localhost URL, e.g. http://127.0.0.1:8765/diagnostics.html.
+
+RELEASE 1.2.1
+
+This release includes transitions between all 22 screens, active navigation indication, restrained dialog / toast / button micro-interactions, and reduced-motion support. The included tests are source and logic checks; use diagnostics.html and the manual verification guide for the browser-specific checks.
+
+STARTUP HOTFIX 1.1.2
+The launcher now selects port 8765-8775 to avoid stale localhost caches from prior versions. Open only the exact URL printed in the terminal. The first startup error is preserved and HTTP/MIME diagnostics are shown on timeout.
+
+
+ADVANCED PERFORMANCE TOOLS 1.2.1
+Each deck now includes a DJ filter, playback-rate control, four hot cues and a four-beat loop. Advanced Mixer includes a timed equal-power transition and offline stereo WAV mix export. WAV rendering uses the current loaded deck buffers and settings from the beginning of each track.
+
+PRO PERFORMANCE REFINEMENTS 1.2.1
+The timed crossfader applies equal-power sine/cosine curves throughout the transition and its visual fader follows the scheduled position. EQ is the only slider with double-click reset. Clear all data removes the current app cache and the app-owned OPFS audio directory.

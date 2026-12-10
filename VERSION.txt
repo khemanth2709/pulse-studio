@@ -1,0 +1,4 @@
+Pulse Studio
+Release 1.2.1
+Performance Tools & Equal-Power Transition Refinements
+8 December 2026

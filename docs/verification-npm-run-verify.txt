@@ -1,0 +1,509 @@
+
+> pulse-studio-local-audio-workstation@1.2.1 verify
+> npm run check && npm test
+
+
+> pulse-studio-local-audio-workstation@1.2.1 check
+> node scripts/check-project.mjs
+
+Checked 24 JavaScript modules; 22 screen destinations; Service Worker assets resolve.
+
+> pulse-studio-local-audio-workstation@1.2.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: deck state includes DJ filter, loop and four persistent hot cue slots
+ok 1 - deck state includes DJ filter, loop and four persistent hot cue slots
+  ---
+  duration_ms: 1.970045
+  type: 'test'
+  ...
+# Subtest: loop and hot cue state are restored through patch-based undo/redo
+ok 2 - loop and hot cue state are restored through patch-based undo/redo
+  ---
+  duration_ms: 1.266798
+  type: 'test'
+  ...
+# Subtest: advanced performance tools are wired to the application and offline exporter
+ok 3 - advanced performance tools are wired to the application and offline exporter
+  ---
+  duration_ms: 7.339733
+  type: 'test'
+  ...
+# Subtest: only EQ sliders receive a reset-to-flat double-click handler
+ok 4 - only EQ sliders receive a reset-to-flat double-click handler
+  ---
+  duration_ms: 2.648745
+  type: 'test'
+  ...
+# Subtest: Clear all data removes every Pulse Studio cache namespace and unregisters the origin service worker
+ok 5 - Clear all data removes every Pulse Studio cache namespace and unregisters the origin service worker
+  ---
+  duration_ms: 1.856263
+  type: 'test'
+  ...
+# Subtest: welcome screen can load the included two-track demo mix without manual file browsing
+ok 6 - welcome screen can load the included two-track demo mix without manual file browsing
+  ---
+  duration_ms: 0.846769
+  type: 'test'
+  ...
+# Subtest: BPM estimator detects steady synthetic 4/4 pulses near 120 BPM
+ok 7 - BPM estimator detects steady synthetic 4/4 pulses near 120 BPM
+  ---
+  duration_ms: 14.748913
+  type: 'test'
+  ...
+# Subtest: BPM estimator rejects a signal too short for a stable estimate
+ok 8 - BPM estimator rejects a signal too short for a stable estimate
+  ---
+  duration_ms: 0.21
+  type: 'test'
+  ...
+# Subtest: PulseApp module registers the pulse-app custom element when imported
+ok 9 - PulseApp module registers the pulse-app custom element when imported
+  ---
+  duration_ms: 18.383867
+  type: 'test'
+  ...
+# Subtest: builds one reusable dual-deck graph with specified EQ frequencies and limiter
+ok 10 - builds one reusable dual-deck graph with specified EQ frequencies and limiter
+  ---
+  duration_ms: 1.833554
+  type: 'test'
+  ...
+# Subtest: crossfader follows an equal-power curve at the centre and endpoints
+ok 11 - crossfader follows an equal-power curve at the centre and endpoints
+  ---
+  duration_ms: 0.447059
+  type: 'test'
+  ...
+# Subtest: deck playback creates a fresh one-shot source for replay and clamps EQ/rate
+ok 12 - deck playback creates a fresh one-shot source for replay and clamps EQ/rate
+  ---
+  duration_ms: 0.729465
+  type: 'test'
+  ...
+# Subtest: playback-rate automation retains an accurate integrated playhead position
+ok 13 - playback-rate automation retains an accurate integrated playhead position
+  ---
+  duration_ms: 0.305791
+  type: 'test'
+  ...
+# Subtest: cue point stores the live position and can be recalled
+ok 14 - cue point stores the live position and can be recalled
+  ---
+  duration_ms: 0.77356
+  type: 'test'
+  ...
+# Subtest: DJ low-pass filter is part of each persistent deck graph and clamps safe cutoff
+ok 15 - DJ low-pass filter is part of each persistent deck graph and clamps safe cutoff
+  ---
+  duration_ms: 0.410786
+  type: 'test'
+  ...
+# Subtest: four-beat loop points are applied and playhead wraps inside the loop
+ok 16 - four-beat loop points are applied and playhead wraps inside the loop
+  ---
+  duration_ms: 0.633273
+  type: 'test'
+  ...
+# Subtest: timed crossfade reports intermediate position and can be cancelled smoothly
+ok 17 - timed crossfade reports intermediate position and can be cancelled smoothly
+  ---
+  duration_ms: 0.375324
+  type: 'test'
+  ...
+# Subtest: timed crossfade follows an equal-power curve throughout the transition
+ok 18 - timed crossfade follows an equal-power curve throughout the transition
+  ---
+  duration_ms: 1.832071
+  type: 'test'
+  ...
+# Subtest: accepts all PRD audio extensions under the size limit
+ok 19 - accepts all PRD audio extensions under the size limit
+  ---
+  duration_ms: 0.965043
+  type: 'test'
+  ...
+# Subtest: rejects unsupported, empty and oversized files
+ok 20 - rejects unsupported, empty and oversized files
+  ---
+  duration_ms: 0.194667
+  type: 'test'
+  ...
+# Subtest: enforces the 20-minute decoded duration cap
+ok 21 - enforces the 20-minute decoded duration cap
+  ---
+  duration_ms: 2.254044
+  type: 'test'
+  ...
+# Subtest: formats storage values predictably
+ok 22 - formats storage values predictably
+  ---
+  duration_ms: 0.199154
+  type: 'test'
+  ...
+# Subtest: DJ filter slider uses a logarithmic scale across 100 Hz to 18 kHz
+ok 23 - DJ filter slider uses a logarithmic scale across 100 Hz to 18 kHz
+  ---
+  duration_ms: 0.870694
+  type: 'test'
+  ...
+# Subtest: DJ filter Hz values round-trip to a stable slider percentage
+ok 24 - DJ filter Hz values round-trip to a stable slider percentage
+  ---
+  duration_ms: 0.209178
+  type: 'test'
+  ...
+# Subtest: DJ filter mapping clamps values to the supported cutoff range
+ok 25 - DJ filter mapping clamps values to the supported cutoff range
+  ---
+  duration_ms: 0.306763
+  type: 'test'
+  ...
+# Subtest: main entry point imports and validates the registered application mount
+ok 26 - main entry point imports and validates the registered application mount
+  ---
+  duration_ms: 19.976086
+  type: 'test'
+  ...
+# Subtest: screen navigation animates both entering and leaving pages
+ok 27 - screen navigation animates both entering and leaving pages
+  ---
+  duration_ms: 1.057209
+  type: 'test'
+  ...
+# Subtest: rapid screen changes cancel previous animations and stale exits are cleaned
+ok 28 - rapid screen changes cancel previous animations and stale exits are cleaned
+  ---
+  duration_ms: 0.191412
+  type: 'test'
+  ...
+# Subtest: navigation updates current page and accessible hidden states
+ok 29 - navigation updates current page and accessible hidden states
+  ---
+  duration_ms: 0.281876
+  type: 'test'
+  ...
+# Subtest: transition styles include reduced-motion support
+ok 30 - transition styles include reduced-motion support
+  ---
+  duration_ms: 0.22418
+  type: 'test'
+  ...
+# Subtest: warm prompt creates warm EQ actions
+ok 31 - warm prompt creates warm EQ actions
+  ---
+  duration_ms: 2.312801
+  type: 'test'
+  ...
+# Subtest: BPM prompt extracts tempo
+ok 32 - BPM prompt extracts tempo
+  ---
+  duration_ms: 0.541408
+  type: 'test'
+  ...
+# Subtest: transition prompt creates crossfade
+ok 33 - transition prompt creates crossfade
+  ---
+  duration_ms: 0.431607
+  type: 'test'
+  ...
+# Subtest: EQ reset returns zero
+ok 34 - EQ reset returns zero
+  ---
+  duration_ms: 0.57604
+  type: 'test'
+  ...
+# Subtest: creates compact nested patches and reverses them
+ok 35 - creates compact nested patches and reverses them
+  ---
+  duration_ms: 2.177601
+  type: 'test'
+  ...
+# Subtest: handles property addition and deletion
+ok 36 - handles property addition and deletion
+  ---
+  duration_ms: 0.262317
+  type: 'test'
+  ...
+# Subtest: validator clamps parameters and removes unknown action types
+ok 37 - validator clamps parameters and removes unknown action types
+  ---
+  duration_ms: 1.114193
+  type: 'test'
+  ...
+# Subtest: validator rejects a malformed plan instead of applying it
+ok 38 - validator rejects a malformed plan instead of applying it
+  ---
+  duration_ms: 0.417796
+  type: 'test'
+  ...
+# Subtest: Appendix B: Smoothly transition to a lo-fi rainy night EQ at 90 BPM
+ok 39 - Appendix B: Smoothly transition to a lo-fi rainy night EQ at 90 BPM
+  ---
+  duration_ms: 1.777931
+  type: 'test'
+  ...
+# Subtest: Appendix B: Make it warmer
+ok 40 - Appendix B: Make it warmer
+  ---
+  duration_ms: 0.414231
+  type: 'test'
+  ...
+# Subtest: Appendix B: More bass on deck B
+ok 41 - Appendix B: More bass on deck B
+  ---
+  duration_ms: 0.201768
+  type: 'test'
+  ...
+# Subtest: Appendix B: Cut the highs on A
+ok 42 - Appendix B: Cut the highs on A
+  ---
+  duration_ms: 0.248947
+  type: 'test'
+  ...
+# Subtest: Appendix B: Switch to the other track quickly
+ok 43 - Appendix B: Switch to the other track quickly
+  ---
+  duration_ms: 0.329276
+  type: 'test'
+  ...
+# Subtest: Appendix B: Slow it down to 85
+ok 44 - Appendix B: Slow it down to 85
+  ---
+  duration_ms: 0.173105
+  type: 'test'
+  ...
+# Subtest: Appendix B: Match the tempos
+ok 45 - Appendix B: Match the tempos
+  ---
+  duration_ms: 0.163171
+  type: 'test'
+  ...
+# Subtest: Appendix B: Reset the EQ
+ok 46 - Appendix B: Reset the EQ
+  ---
+  duration_ms: 0.270909
+  type: 'test'
+  ...
+# Subtest: Appendix B: Brighter and more energetic
+ok 47 - Appendix B: Brighter and more energetic
+  ---
+  duration_ms: 0.312321
+  type: 'test'
+  ...
+# Subtest: Appendix B: Blend both tracks evenly
+ok 48 - Appendix B: Blend both tracks evenly
+  ---
+  duration_ms: 0.348424
+  type: 'test'
+  ...
+# Subtest: Appendix B: Make it sound like late-night radio
+ok 49 - Appendix B: Make it sound like late-night radio
+  ---
+  duration_ms: 0.166525
+  type: 'test'
+  ...
+# Subtest: Appendix B: Make it better
+ok 50 - Appendix B: Make it better
+  ---
+  duration_ms: 0.08813
+  type: 'test'
+  ...
+# Subtest: all 22 screen destinations are present in the prescribed order
+ok 51 - all 22 screen destinations are present in the prescribed order
+  ---
+  duration_ms: 8.575375
+  type: 'test'
+  ...
+# Subtest: service worker app-shell cache paths all exist
+ok 52 - service worker app-shell cache paths all exist
+  ---
+  duration_ms: 4.72044
+  type: 'test'
+  ...
+# Subtest: the shipped application uses no framework, CDN script or runtime dependency
+ok 53 - the shipped application uses no framework, CDN script or runtime dependency
+  ---
+  duration_ms: 1.384571
+  type: 'test'
+  ...
+# Subtest: responsive desktop/tablet and reduced-motion styling is present
+ok 54 - responsive desktop/tablet and reduced-motion styling is present
+  ---
+  duration_ms: 1.243403
+  type: 'test'
+  ...
+# Subtest: all relative JavaScript imports and worker URLs resolve
+ok 55 - all relative JavaScript imports and worker URLs resolve
+  ---
+  duration_ms: 11.907017
+  type: 'test'
+  ...
+# Subtest: worker decode, validation, patch history and diagnostics modules exist
+ok 56 - worker decode, validation, patch history and diagnostics modules exist
+  ---
+  duration_ms: 1.380285
+  type: 'test'
+  ...
+# Subtest: all 22 screens have a direct index entry
+ok 57 - all 22 screens have a direct index entry
+  ---
+  duration_ms: 2.411787
+  type: 'test'
+  ...
+# Subtest: boot guard explains file protocol launches and catches module startup failures
+ok 58 - boot guard explains file protocol launches and catches module startup failures
+  ---
+  duration_ms: 4.664598
+  type: 'test'
+  ...
+# Subtest: application component is registered as pulse-app and emits a ready event
+ok 59 - application component is registered as pulse-app and emits a ready event
+  ---
+  duration_ms: 1.03063
+  type: 'test'
+  ...
+# Subtest: new boot guide and boot guard are precached by the current Service Worker
+ok 60 - new boot guide and boot guard are precached by the current Service Worker
+  ---
+  duration_ms: 1.016719
+  type: 'test'
+  ...
+# Subtest: advanced offline exporter and DJ filter scale are part of the offline app shell
+ok 61 - advanced offline exporter and DJ filter scale are part of the offline app shell
+  ---
+  duration_ms: 0.904674
+  type: 'test'
+  ...
+# Subtest: deck controls, hot cues, loop, timed crossfade and WAV export are wired
+ok 62 - deck controls, hot cues, loop, timed crossfade and WAV export are wired
+  ---
+  duration_ms: 0.819669
+  type: 'test'
+  ...
+# Subtest: classic boot guard is the single module entry point
+ok 63 - classic boot guard is the single module entry point
+  ---
+  duration_ms: 1.074905
+  type: 'test'
+  ...
+# Subtest: boot guard retains the first exception rather than overwriting it with timeout
+ok 64 - boot guard retains the first exception rather than overwriting it with timeout
+  ---
+  duration_ms: 1.306677
+  type: 'test'
+  ...
+# Subtest: boot timeout probes actual module paths and MIME types
+ok 65 - boot timeout probes actual module paths and MIME types
+  ---
+  duration_ms: 0.284589
+  type: 'test'
+  ...
+# Subtest: new launcher port isolates stale caches from previous releases
+ok 66 - new launcher port isolates stale caches from previous releases
+  ---
+  duration_ms: 0.225132
+  type: 'test'
+  ...
+# Subtest: service worker cache version is incremented
+ok 67 - service worker cache version is incremented
+  ---
+  duration_ms: 0.381252
+  type: 'test'
+  ...
+# Subtest: main module detects a registered-but-unmounted component
+ok 68 - main module detects a registered-but-unmounted component
+  ---
+  duration_ms: 0.235047
+  type: 'test'
+  ...
+# Subtest: store updates and undo/redo restore mixer state
+ok 69 - store updates and undo/redo restore mixer state
+  ---
+  duration_ms: 2.844565
+  type: 'test'
+  ...
+# Subtest: range transaction collapses repeated changes into one history entry
+ok 70 - range transaction collapses repeated changes into one history entry
+  ---
+  duration_ms: 0.733892
+  type: 'test'
+  ...
+# Subtest: a complete AI plan is one undo operation
+ok 71 - a complete AI plan is one undo operation
+  ---
+  duration_ms: 0.576831
+  type: 'test'
+  ...
+# Subtest: decodes mono PCM16 samples to normalised Float32
+ok 72 - decodes mono PCM16 samples to normalised Float32
+  ---
+  duration_ms: 1.174612
+  type: 'test'
+  ...
+# Subtest: decodes interleaved stereo PCM24 into separate channels
+ok 73 - decodes interleaved stereo PCM24 into separate channels
+  ---
+  duration_ms: 0.161468
+  type: 'test'
+  ...
+# Subtest: decodes 32-bit IEEE float WAV and sanitises non-finite values
+ok 74 - decodes 32-bit IEEE float WAV and sanitises non-finite values
+  ---
+  duration_ms: 0.253884
+  type: 'test'
+  ...
+# Subtest: rejects non-WAV input and truncated chunks
+ok 75 - rejects non-WAV input and truncated chunks
+  ---
+  duration_ms: 0.619223
+  type: 'test'
+  ...
+# Subtest: encodes a stereo 16-bit PCM WAV with correct RIFF metadata
+ok 76 - encodes a stereo 16-bit PCM WAV with correct RIFF metadata
+  ---
+  duration_ms: 1.090418
+  type: 'test'
+  ...
+# Subtest: duplicates mono is not done in the encoder and rejects malformed channels
+ok 77 - duplicates mono is not done in the encoder and rejects malformed channels
+  ---
+  duration_ms: 0.546486
+  type: 'test'
+  ...
+# Subtest: sanitises non-finite and out-of-range samples
+ok 78 - sanitises non-finite and out-of-range samples
+  ---
+  duration_ms: 0.279222
+  type: 'test'
+  ...
+# Subtest: offline WAV export builds the mix graph from live deck settings and returns a playable PCM Blob
+ok 79 - offline WAV export builds the mix graph from live deck settings and returns a playable PCM Blob
+  ---
+  duration_ms: 4.812796
+  type: 'test'
+  ...
+# Subtest: offline export refuses to run without an audio buffer or OfflineAudioContext
+ok 80 - offline export refuses to run without an audio buffer or OfflineAudioContext
+  ---
+  duration_ms: 0.531233
+  type: 'test'
+  ...
+# Subtest: offline render rejects a mix that would exceed the memory budget before allocation
+ok 81 - offline render rejects a mix that would exceed the memory budget before allocation
+  ---
+  duration_ms: 0.177232
+  type: 'test'
+  ...
+1..81
+# tests 81
+# suites 0
+# pass 81
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 442.126724

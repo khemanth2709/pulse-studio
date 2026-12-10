@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d0b"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'">
+<link rel="stylesheet" href="./css/main.css"><title>Pulse Studio — Browser Diagnostics</title>
+</head>
+<body>
+<main class="shell">
+<header class="topbar"><div class="brand"><i class="dot"></i>PULSE STUDIO</div><span class="pill">LOCAL DIAGNOSTICS</span><a class="btn" href="./index.html">RETURN TO STUDIO</a></header>
+<section class="panel stack diagnostics-panel">
+<div class="eyebrow">ENVIRONMENT READINESS</div><h1>Browser diagnostics</h1>
+<p class="muted">Runs local checks only. No audio, prompt, transcript or diagnostic result is sent to a server.</p>
+<div class="row"><button class="btn primary" id="runChecks">RUN CHECKS</button><span id="diagnosticSummary" class="status" role="status" aria-live="polite">Not run yet.</span></div>
+<div id="diagnosticResults" class="list"></div>
+</section>
+</main>
+<script type="module" src="./js/diagnostics.js"></script>
+</body></html>

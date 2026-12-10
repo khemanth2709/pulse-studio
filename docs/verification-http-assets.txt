@@ -1,0 +1,18 @@
+Pulse Studio 1.2.1 — Local HTTP app-shell validation
+Date: 8 December 2026
+
+Method:
+- Started Python's built-in static HTTP server on 127.0.0.1:19017.
+- Parsed every entry in sw.js APP_SHELL.
+- Requested every listed path over HTTP and validated 200 status and non-empty body.
+- Inspected response content types for HTML, manifest, CSS, JavaScript, icons and WAV audio.
+
+Result: 37 / 37 app-shell assets returned HTTP 200.
+- App root and index.html: text/html
+- manifest.webmanifest: application/manifest+json
+- CSS files: text/css
+- JavaScript modules and workers: text/javascript
+- Demo WAV audio: audio/x-wav (1,764,044 bytes each)
+- SVG / PNG icons: image/svg+xml and image/png
+
+This validates static serving and asset resolution. It does not validate browser rendering or real audio-device output.
